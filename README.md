@@ -1,41 +1,67 @@
-# Charity Landing Page
+# Charity Landing Page (React + Vite + Tailwind)
 
-Landing page moderna y responsiva para una organización benéfica, desarrollada con **React**, **Vite** y **TailwindCSS**.
+Landing page responsive para una iniciativa solidaria. El foco estuvo en traducir con fidelidad un diseño de Figma a componentes reutilizables manteniendo buena performance y limpieza visual.
 
-> **Este proyecto fue realizado como trabajo final del curso de Fullstack de UTN.**
-> El diseño original de la página fue provisto en Figma por otra persona, y mi tarea consistió en implementarlo en React respetando fielmente la estructura y estilos como parte del desafío final.
+> Trabajo final del curso Fullstack (UTN). El diseño base fue provisto externamente; la implementación y adaptación a la arquitectura React fue propia.
 
-El objetivo es mostrar campañas, estadísticas, equipo y testimonios de manera atractiva y adaptable a cualquier dispositivo.
+Presenta secciones de campañas, métricas, equipo y testimonios en un layout adaptable a móviles, tablets y escritorio.
 
-## ✨ Características
-- Componentes reutilizables y optimizados
-- Diseño limpio y profesional
-- Uso de Tailwind para estilos rápidos y consistentes
-- Fácil de mantener y escalar
+## ✨ Highlights
+- Componentización clara (separación de UI y datos simulados)
+- Estilos utilitarios con Tailwind para iteración veloz
+- Build ultrarrápido gracias a Vite
+- Base fácil de escalar (nomenclatura consistente y archivos divididos por responsabilidad)
 
-## 🚀 Deploy
-👉 [Ver online en Vercel](https://charity-landing-page-gold.vercel.app/)
+## 🚀 Demo en producción
+Disponible en Vercel: **https://proyecto-final-react-42a2.vercel.app/**
 
-## 📷 Captura
-![Screenshot final de la pagina](public/screenshot.png)
+## 📷 Capturas
+![Screenshot principal](public/screenshot.png)
+<!-- Puedes añadir más capturas si lo deseas colocando archivos adicionales en /public -->
 
-## 📂 Estructura del proyecto
-- **React + Vite** para el desarrollo rápido y modular
-- **Tailwind CSS** para estilos utilitarios
-- Carpeta `src/components` con todos los componentes principales
-- Imágenes y assets en `public/`
+## 🧱 Stack principal
+- React 18 (funcional + hooks)
+- Vite (dev server / bundling)
+- Tailwind CSS + PostCSS
+- ESLint para estandarizar código
 
-## ▶️ Cómo correr el proyecto
-1. Clona el repositorio
-2. Instala dependencias:
+## 📂 Estructura (alto nivel)
+```
+src/
+  components/   # Componentes reutilizables de UI
+  assets/       # (si se agregan assets manejados por bundler)
+  ...           # Otros módulos / hooks / utils futuros
+public/         # Imágenes estáticas y favicon
+```
+
+## ▶️ Ejecución local
+1. Clonar el repositorio
+2. Instalar dependencias
 	```bash
 	npm install
 	```
-3. Inicia el entorno de desarrollo:
+3. Ambiente de desarrollo (hot reload)
 	```bash
 	npm run dev
 	```
-4. Abre [http://localhost:5173](http://localhost:5173) en tu navegador
+4. Abrir en el navegador: http://localhost:5173
+
+### Scripts útiles
+```bash
+npm run dev     # Servidor de desarrollo
+npm run build   # Genera artefactos de producción en dist/
+npm run preview # Sirve el build para verificación local
+```
+
+## 🛣️ Posibles mejoras futuras
+- Integrar datos reales vía API / CMS
+- Añadir dark mode con toggle persistente
+- Tests unitarios (React Testing Library + Vitest)
+- Optimización de imágenes (formatos WebP/AVIF)
+- Animaciones suaves (Framer Motion)
+
+## 📜 Licencia / Uso
+Proyecto educativo. Puedes usarlo como referencia o base para proyectos propios dando crédito al autor original.
 
 ## 👨‍💻 Autor
-Brian Nicolás Battauz
+Estanislao Cullen
